@@ -4,8 +4,6 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project tries to adhere to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased Changes]
-
 ## [6.1.4] - Unreleased
 
 ### Fixed
@@ -23,11 +21,7 @@ and this project tries to adhere to [Semantic Versioning](https://semver.org/spe
 
 ### Fixed
 
-- Fix startup with Sable when Mixin resolves an interpolation diagnostic helper excluded from the release jar. Keep the preservation oracle in the development test runtime behind a packaged observer interface.
-
-### Verification
-
-- Scan every class in the actual release jar for references to excluded GameTests, with a negative control reproducing the missing helper reference.
+- Fix startup with Sable when Mixin resolves an interpolation diagnostic helper excluded from the release jar.
 
 ## [6.1.3] - Unreleased
 
@@ -35,10 +29,6 @@ and this project tries to adhere to [Semantic Versioning](https://semver.org/spe
 
 - Preserve explicit dimension provenance for Sable UDP snapshots and interpolation-clock updates across dimension-packet ordering; negotiate native UDP support and retain unchanged-wire TCP fallback with older peers.
 - Evaluate retained Sable rider portal approach at the authoritative mounted eye rather than the seat origin, so roll/pitch does not incorrectly reject inward eye motion or authorize outward eye motion. Keep the existing stale-request guards.
-
-### Verification
-
-- Add angular point-velocity regressions, compiled production mount-traversal/anchor contracts, and a native rigid-body guard GameTest using actual direct and nested mounts. The native guard test is not an end-to-end rolling-flight or network-handoff certification.
 
 See [`changelog/6.1.3.md`](changelog/6.1.3.md) for patch scope and verification limits.
 
@@ -53,9 +43,7 @@ See [`changelog/6.1.3.md`](changelog/6.1.3.md) for patch scope and verification 
 
 ### Changed
 
-- Add genuinely assembled multi-chunk ships, working machinery and cargo, repeated ordinary/stack crossings, and vertical broadside outbound/return coverage over UDP and TCP.
 - Add pinned real Aeronautics propulsion lanes and strict full-hull, rider, cargo, kinetic and framebuffer evidence.
-- Require all six ship lanes in the 47-job CI/release contract without weakening existing renderer/network checks.
 
 See [`changelog/6.1.2.md`](changelog/6.1.2.md) for patch notes and explicit compatibility limits.
 
@@ -69,7 +57,6 @@ See [`changelog/6.1.2.md`](changelog/6.1.2.md) for patch notes and explicit comp
 ### Changed
 
 - Expand detached-rider native regressions to acknowledgement rejection, cancellation, replacement players, death, unrelated seats/dimensions, post-Ack seat timeout, cleanup and disconnect. Add port-scoped latency/jitter/loss lanes without relaxing gameplay assertions.
-- Require all 41 CI checks for release evidence, including eight native transport/API/network lanes and the existing 30 renderer/shader configurations.
 
 See [`changelog/6.1.1.md`](changelog/6.1.1.md) for the complete patch release notes.
 
@@ -84,7 +71,6 @@ See [`changelog/6.1.1.md`](changelog/6.1.1.md) for the complete patch release no
 ### Fixed
 
 - Preserve every in-range global portal's destination loader when ordinary portal entity queries exceed their overflow threshold.
-- Await NeoForge saved-data IO before test-fixture cleanup and reject asynchronous cleanup/shutdown errors after GameTest success.
 
 This is the first, stationary prototype milestone of issue #24. There is no physical anchor item, automatic building relocation, moving Sable miniature, or scale-changing Sable handoff. See [miniature base usage and limitations](docs/miniature-bases.md).
 
@@ -97,9 +83,6 @@ This is the first, stationary prototype milestone of issue #24. There is no phys
 
 ### Changed
 
-- Overlap independent shader-pack and fixture checks, preserve exact main-tested release artifacts, and reuse only complete same-commit verification evidence before publication.
-- Require fault-injected End chunk recovery and resend in every real-pack lane; report scene progress and heartbeat diagnostics.
-
 See [`changelog/6.0.13.md`](changelog/6.0.13.md) and the [issue acceptance map](docs/issue-resolution-6.0.13.md).
 
 ## [6.0.12] - 2026-10-09
@@ -108,7 +91,6 @@ See [`changelog/6.0.13.md`](changelog/6.0.13.md) and the [issue acceptance map](
 
 - Synchronized NeOculus texture metadata with texture allocation and deletion, fixing stale depth dimensions after shader reload while preserving cached lookups.
 - Prevented parallel Forgified Fabric native receiver registration from corrupting NeoForge payload registries or leaving the network setup phase open after a registration failure.
-- Graphical verification now reports unexpected disconnects immediately and reads newly appended server-log data, preserving incomplete lines and normal shutdown behavior.
 
 ### Changed
 
@@ -121,7 +103,6 @@ See [`changelog/6.0.12.md`](changelog/6.0.12.md) for the complete release notes 
 ### Added
 
 - Independent terrain-renderer and shader detection, including pinned Embeddium 1.0.15 and NeOculus 1.8.7 integration alongside Sodium 0.8.12 and official Iris 1.8.14-beta.1.
-- Active shader, shadow, real-pack, lower-capability OpenGL and Flywheel graphical regression lanes, with dependency ABI checks and failure diagnostics.
 
 ### Fixed
 
@@ -130,11 +111,10 @@ See [`changelog/6.0.12.md`](changelog/6.0.12.md) for the complete release notes 
 - Sodium block updates arriving between initial mesh submission and upload after a resource reload.
 - NeOculus early connection initialization and framebuffer depth/stencil copying with a framebuffer-blit fallback when copy-image is unavailable.
 - Create/Flywheel portal rendering through a scoped vanilla fallback that restores the selected main-view backend.
-- Optional QIO GameTest discovery without Sable and exclusion of development verification hooks from release jars.
 
 ### Changed
 
-- Documented supported renderer combinations, shaderpack coverage limits and the full CI/release acceptance matrix.
+- Documented supported renderer combinations and shaderpack compatibility limits.
 
 See [`changelog/6.0.11.md`](changelog/6.0.11.md) for the release notes and compatibility limits.
 
@@ -143,13 +123,9 @@ See [`changelog/6.0.11.md`](changelog/6.0.11.md) for the release notes and compa
 ### Fixed
 
 - Cached OpenGL buffers and vertex arrays now initialize objects on drivers supporting direct state access, fixing Veil's unknown-object debug labels and failed particle buffer uploads. Older OpenGL contexts retain the existing allocation path.
-- Sable verification now runs physics fixtures near the origin, measures gravity and drag over a complete simulation interval, inserts items through the public inventory API, and snapshots sided inventories immediately before assembly.
 - Prevented Create 6.0.10 item drains from duplicating their held item into a dropped entity during Sable assembly.
 
 ### Changed
-
-- Core verification rejects optional GameTest failures instead of reporting a successful run with failed Sable checks.
-- Added a graphical regression covering cached object initialization, cache refill, immediate debug labels, and direct-state-access uploads.
 
 See [`changelog/6.0.10.md`](changelog/6.0.10.md) for the release notes.
 
@@ -157,9 +133,7 @@ See [`changelog/6.0.10.md`](changelog/6.0.10.md) for the release notes.
 
 ### Added
 
-- Seamless Sable 2.0.5 cross-dimension sublevel and rider handoff with automated UDP/TCP graphical E2E coverage.
-- Portal clipping and renderer-matrix visual regression coverage, including Veil compatibility.
-- Canonical verification, nightly checks, and hardened tag/release automation.
+- Seamless Sable 2.0.5 cross-dimension sublevel and rider handoff.
 
 ### Fixed
 
@@ -177,16 +151,9 @@ See [`changelog/6.0.9.md`](changelog/6.0.9.md) for the complete release notes.
 
 ## [6.0.8] - 2026-08-29
 
-### Added
-
-- Real NeoForge GameTest coverage for the Sable 2.0.5 portal collision integration.
-- Deterministic collision-wrapper contract tests.
-- Automated GitHub and CurseForge release publishing workflows.
-
 ### Changed
 
 - Updated the NeoForge development baseline to 21.1.228 for Sable 2.0.5.
-- Isolated clean-runner dependency resolution for Sable's embedded libraries.
 
 ### Fixed
 
