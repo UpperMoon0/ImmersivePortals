@@ -83,7 +83,7 @@ This is the first, stationary prototype milestone of issue #24. There is no phys
 
 ### Changed
 
-See [`changelog/6.0.13.md`](changelog/6.0.13.md) and the [issue acceptance map](docs/issue-resolution-6.0.13.md).
+See [`changelog/6.0.13.md`](changelog/6.0.13.md).
 
 ## [6.0.12] - 2026-10-09
 

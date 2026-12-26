@@ -101,7 +101,7 @@ The [pinned download manifest](../tools/shaderpacks/real-packs.json) defines Mak
 (`shadowless_high`) and Complementary Reimagined r5.5.1 (`POTATO`), each run on official Iris and NeOculus.
 Downloads are hash-checked; pack ZIPs are not bundled in releases or evidence artifacts. These preset-specific
 smoke scenes do not certify other packs/presets or arbitrary pack-specific shadows. Shadow acceptance uses
-the separate owned fixture below. See the [shader clipping audit](../misc/iris-clipping-audit.md).
+the separate owned fixture below.
 
 To reproduce with an existing, unmodified ZIP:
 
